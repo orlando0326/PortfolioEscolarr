@@ -12,7 +12,7 @@ using PortfolioEscolar.Api.Data;
 namespace PortfolioEscolar.Api.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261126111917_initial")]
+    [Migration("20261203121422_initial")]
     partial class initial
     {
         /// <inheritdoc />
